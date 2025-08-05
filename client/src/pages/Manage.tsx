@@ -852,6 +852,7 @@ export default function Manage() {
           )}
         </CardContent>
       </Card>
+      )}
       
       {/* 联系信息管理卡片 */}
       {activeTab === "contact" && (
@@ -947,6 +948,7 @@ export default function Manage() {
           </div>
         </CardContent>
       </Card>
+      )}
 
       {/* 合约地址管理卡片 */}
       {activeTab === "contracts" && (
@@ -1150,6 +1152,7 @@ export default function Manage() {
           </div>
         </CardContent>
       </Card>
+      )}
 
       {/* 推文管理卡片 */}
       {activeTab === "tweets" && (
